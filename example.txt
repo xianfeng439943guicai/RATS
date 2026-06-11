@@ -1,0 +1,2 @@
+这是修复HttpMessageNotWritableException后的示例文件内容。
+下载功能现在可以正常使用！

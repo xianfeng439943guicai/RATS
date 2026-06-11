@@ -1,0 +1,1 @@
+这是一个springboot+IDEA2024做后端，vue+Elementplus+node.js做前端，mysql做数据库的即时网页通信项目
